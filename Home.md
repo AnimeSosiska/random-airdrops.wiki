@@ -27,7 +27,7 @@ Go to your user folder (C:/users/your-username/), then Zomboid/mods
 Here you'll need create a couple of folders, like this: `SomeNameYouLike/common/media/lua/shared/Translate/YourLanguageCode`. Then, create `IG_UI_YourLanguageCode.txt`-file
 In the end you will hame something like this: `customTranslation/common/media/lua/shared/Translate/EN/IG_UI_EN.txt`
 
-* Your language code you can find on [pz-wiki](pzwiki.net/wiki/Translations) under Languages -> Build 42
+* Your language code you can find on [pz-wiki](https://pzwiki.net/wiki/Translations) under Languages -> Build 42
 
 ### What to put into IG_UI file
 Example for english:
