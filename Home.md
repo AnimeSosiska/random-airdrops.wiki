@@ -14,7 +14,7 @@ To create a spawnpoint for an airdrop, simply follow this format:
 { x = 12345, y = 12345, z = 0, name = "WestPoint_School" }
 ```
 
-Full example of the file you can find [here](https://github.com/AnimeSosiska/random-airdrops/tree/main/Examples/AirdropPositions.ini)
+Full example of the file you can find [here](https://github.com/AnimeSosiska/random-airdrops/blob/main/Examples/AirdropPositions.ini)
 
 ### But there's a problem.
 You need to create a translation file for airdrop positions. Don't worry, it's as simple, as creating a spawnpoint.
@@ -50,7 +50,7 @@ Save the file, and you're good to go!
 First of all, go to your user folder (C:/users/your-username/), then Zomboid/Lua/   
 Here you'll need to find AirdropLootTable.ini. It won't be there, if you never played with this mod.
 
-Here's an [example file](github.com/AnimeSosiska/random-airdrops/tree/main/Examples/AirdropLootTables.ini)
+Here's an [example file](https://github.com/AnimeSosiska/random-airdrops/blob/main/Examples/AirdropLootTables.ini)
 
 ### Attributes
 Every element in this file have this attributes:
